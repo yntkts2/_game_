@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+#gameContainer {
+  position: relative;
+}
+
+#gameCanvas {
+  display: block;
+}
+
+#jumpButton {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 90px;
+  cursor: pointer;
+}
